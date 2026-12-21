@@ -22,8 +22,10 @@
      xmlns:QualityModel="http://purl.org/net/QualityModel#"
      xmlns:oquo-oquare-qm="https://purl.org/oquo-oquare-qm#">
     <owl:Ontology rdf:about="https://purl.org/oquo-huron">
-        <owl:versionIRI rdf:resource="https://purl.org/oquo-huron/v2.0.2"/>
+        <owl:versionIRI rdf:resource="https://purl.org/oquo-huron/v2.0.3"/>
         <owl:imports rdf:resource="https://purl.org/oquo-oquare-qm/v2.0.1"/>
+        <owl:priorVersion rdf:resource="https://purl.org/oquo-huron/v2.0.2"/>
+        <owl:versionInfo>2.0.3</owl:versionInfo>
         <dc:contributor rdf:resource="https://orcid.org/0000-0002-7558-2880"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-0201-3115"/>
         <dc:contributor rdf:resource="https://orcid.org/0000-0003-1857-1744"/>
@@ -217,10 +219,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#AnnotationPropertiesWithNoDescriptionMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of annotation properties lacking a description in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of annotation properties lacking a description in the ontology.
+APWND = AP_¬D / AP, where AP is the number of annotation properties in the ontology and AP_¬D is the number of annotation properties with no description.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>APWND</rdf1:acronym>
-        <rdfs:comment>The Percentage of annotation properties lacking a description in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of annotation properties lacking a description in the ontology.</rdfs:comment>
         <rdfs:label>annotation properties with no description metric</rdfs:label>
     </owl:Class>
     
@@ -298,10 +301,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#AnnotationPropertiesWithNoNameMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of annotation properties lacking a name in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of annotation properties lacking a name in the ontology.
+APWNN = AP_¬N / AP, where AP is the number of annotation properties in the ontology and AP_¬N is the number of annotation properties with no name.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>APWNN</rdf1:acronym>
-        <rdfs:comment>The Percentage of annotation properties lacking a name in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of annotation properties lacking a name in the ontology.</rdfs:comment>
         <rdfs:label>annotation properties with no name metric</rdfs:label>
     </owl:Class>
     
@@ -379,10 +383,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#AnnotationPropertiesWithNoSynonymMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of annotation properties lacking a synonym in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of annotation properties lacking a synonym in the ontology.
+APWNS = AP_¬S / AP, where AP is the number of annotation properties in the ontology and AP_¬S is the number of annotation properties with no synonym.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>APWNS</rdf1:acronym>
-        <rdfs:comment>The Percentage of annotation properties lacking a synonym in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of annotation properties lacking a synonym in the ontology.</rdfs:comment>
         <rdfs:label>annotation properties with no synonym metric</rdfs:label>
     </owl:Class>
     
@@ -599,10 +604,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ClassesWithNoDescriptionMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of classes lacking a description in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of classes lacking a description in the ontology.
+CWND = C_¬D / C, where C is the number of classes in the ontology and C_¬D is the number of classes with no description.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>CWND</rdf1:acronym>
-        <rdfs:comment>The Percentage of classes lacking a description in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of classes lacking a description in the ontology.</rdfs:comment>
         <rdfs:label>classes with no description metric</rdfs:label>
     </owl:Class>
     
@@ -680,10 +686,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ClassesWithNoNameMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of classes lacking a name in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of classes lacking a name in the ontology.
+CWNN = C_¬N / C, where C is the number of classes in the ontology and C_¬N is the number of classes with no name.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>CWNN</rdf1:acronym>
-        <rdfs:comment>The Percentage of classes lacking a name in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of classes lacking a name in the ontology.</rdfs:comment>
         <rdfs:label>classes with no name metric</rdfs:label>
     </owl:Class>
     
@@ -761,10 +768,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ClassesWithNoSynonymMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of classes lacking a synonym in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of classes lacking a synonym in the ontology.
+CWNS = C_¬S / C, where C is the number of classes in the ontology and C_¬S is the number of classes with no synonym.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>CWNS</rdf1:acronym>
-        <rdfs:comment>The Percentage of classes lacking a synonym in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of classes lacking a synonym in the ontology.</rdfs:comment>
         <rdfs:label>classes with no synonym metric</rdfs:label>
     </owl:Class>
     
@@ -849,10 +857,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DataPropertiesWithNoDescriptionMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of data properties lacking a description in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of data properties lacking a description in the ontology.
+DPWND = DP_¬D / DP, where DP is the number of data properties in the ontology and DP_¬D is the number of data properties with no description.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DPWND</rdf1:acronym>
-        <rdfs:comment>The Percentage of data properties lacking a description in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of data properties lacking a description in the ontology.</rdfs:comment>
         <rdfs:label>data properties with no description metric</rdfs:label>
     </owl:Class>
     
@@ -930,10 +939,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DataPropertiesWithNoNameMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of data properties lacking a name in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of data properties lacking a name in the ontology.
+DPWNN = DP_¬N / DP, where DP is the number of data properties in the ontology and DP_¬N is the number of data properties with no name.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DPWNN</rdf1:acronym>
-        <rdfs:comment>The Percentage of data properties lacking a name in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of data properties lacking a name in the ontology.</rdfs:comment>
         <rdfs:label>data properties with no name metric</rdfs:label>
     </owl:Class>
     
@@ -1011,10 +1021,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DataPropertiesWithNoSynonymMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of data properties lacking a synonym in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of data properties lacking a synonym in the ontology.
+DPWNS = DP_¬S / DP, where DP is the number of data properties in the ontology and DP_¬S is the number of data properties with no synonym.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DPWNS</rdf1:acronym>
-        <rdfs:comment>The Percentage of data properties lacking a synonym in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of data properties lacking a synonym in the ontology.</rdfs:comment>
         <rdfs:label>data properties with no synonym metric</rdfs:label>
     </owl:Class>
     
@@ -1165,7 +1176,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DescriptionsPerAnnotationPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with annotation properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with annotation properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+DxAP = D_AP / AP, where D_AP is the total number of descriptions associated with the annotation properties and AP is the number of annotation properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DxAP</rdf1:acronym>
         <rdfs:comment>The total number of annotation property descriptions over the total number of annotation properties.</rdfs:comment>
@@ -1253,7 +1265,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DescriptionsPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with classes, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with classes, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers.
+DxC = D_C / C, where D_C is the total number of descriptions associated with the classes and C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DxC</rdf1:acronym>
         <rdfs:comment>The total number of class descriptions over the total number of classes.</rdfs:comment>
@@ -1341,7 +1354,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DescriptionsPerDataPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with data type properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with data type properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+DxDP = D_DP / DP, where D_DP is the total number of descriptions associated with the data properties and DP is the number of data properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DxDP</rdf1:acronym>
         <rdfs:comment>The total number of data property descriptions over the total number of data properties.</rdfs:comment>
@@ -1429,7 +1443,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DescriptionsPerObjectPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with object properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with object properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+DxOP = D_OP / OP, where D_OP is the total number of descriptions associated with the object properties and OP is the number of object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DxOP</rdf1:acronym>
         <rdfs:comment>The total number of object property descriptions over the total number of object properties.</rdfs:comment>
@@ -1464,7 +1479,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#DescriptionsPerPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of descriptions associated with properties, which can also be provided by using different annotation properties used by the community to include descriptions (rdfs:comment, skos:definition, dcterms:description, etc.). This metric is calculated as the total number of descriptions associated with ontology properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+DxP = (D_AP + D_DP + D_OP) / (AP + DP + OP), where D_AP, D_DP and D_OP are the total numbers of descriptions associated with the annotation, data and object properties, and AP, DP and OP are the numbers of annotation, data and object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>DxP</rdf1:acronym>
         <rdfs:comment>Number of descriptions per property in the ontology, considering object, datatype, and annotation properties.</rdfs:comment>
@@ -1557,7 +1573,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#LexicalRegularitiesPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric measures the proportion between the total number of lexical regularities appearing in the ontology and the total number of classes. This metric can measure whether the ontology is using genus-differentia naming style.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric measures the proportion between the total number of lexical regularities appearing in the ontology and the total number of classes. This metric can measure whether the ontology is using genus-differentia naming style.
+LRsxC = LR / C, where LR is the number of lexical regularities appearing in the ontology and C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>LRsxC</rdf1:acronym>
         <rdfs:comment>The number of lexical regularities appearing in the ontology over the number of classes.</rdfs:comment>
@@ -1617,10 +1634,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#LexicalRegularityClassPercentageMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">The percentage of classes in the ontology that are LR classes. In other words, the percentage of classes whose complete name is a lexical regularity.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">The proportion of classes in the ontology that are LR classes. In other words, the proportion of classes whose complete name is a lexical regularity.
+LRClassPCT = |C_LR| / C, where C_LR is the set of LR classes, i.e. the classes whose complete name is a lexical regularity, |C_LR| is its size, and C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>LRClassPCT</rdf1:acronym>
-        <rdfs:comment>The percentage of classes in the ontology that are LR classes.</rdfs:comment>
+        <rdfs:comment>The proportion of classes in the ontology that are LR classes.</rdfs:comment>
         <rdfs:label>lexical regularity class percentage metric</rdfs:label>
     </owl:Class>
     
@@ -1688,7 +1706,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#LexicallySuggestLogicallyDefineMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric is related to the design principle of the same name, which we interpret as follows: what is expressed in natural language for humans should be expressed as logical axioms for the machine. It is calculated as the ratio in which an LR class is semantically related to other classes exhibiting its lexical regularity. Here, two classes are semantically related if there exist a path of an arbitrary length between them through the axioms in the ontology (i.e. subclass of, equivalency, or domain/range property). For computational reasons, we limited the length of the path between classes up to 5 steps; thus, classes semantically related between them through longer paths will be considered as not semantically related. In this case, positive cases are classes exhibiting a lexical regularity and that are semantically linked with the corresponding LR class. Negative cases are classes exhibiting a lexical regularity and that are not semantically linked with the corresponding LR class. The value of the metric is calculated by dividing the positive cases by the total number of cases. This metric is calculated for each LR class. The final value of the metric for an ontology is calculated as the sum of all the positive cases divided by the sum of all the positive and negative cases obtained by each LR class in the ontology. The value is in the range [0, 1], the highest values representing the best values for the metric.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric is related to the design principle of the same name, which we interpret as follows: what is expressed in natural language for humans should be expressed as logical axioms for the machine. It is calculated as the ratio in which an LR class is semantically related to other classes exhibiting its lexical regularity. Here, two classes are semantically related if there exist a path of an arbitrary length between them through the axioms in the ontology (i.e. subclass of, equivalency, or domain/range property). For computational reasons, we limited the length of the path between classes up to 5 steps; thus, classes semantically related between them through longer paths will be considered as not semantically related. In this case, positive cases are classes exhibiting a lexical regularity and that are semantically linked with the corresponding LR class. Negative cases are classes exhibiting a lexical regularity and that are not semantically linked with the corresponding LR class. The value of the metric is calculated by dividing the positive cases by the total number of cases. This metric is calculated for each LR class. The final value of the metric for an ontology is calculated as the sum of all the positive cases divided by the sum of all the positive and negative cases obtained by each LR class in the ontology. The value is in the range [0, 1], the highest values representing the best values for the metric.
+LSLD = (Σ_{c ∈ C_LR} linkedClassesExhibiting(c)) / (Σ_{c ∈ C_LR} classesExhibiting(c)), where C_LR is the set of LR classes, i.e. the classes whose complete name is a lexical regularity, classesExhibiting(c) is the number of classes, other than c, whose name exhibits the name of c, and linkedClassesExhibiting(c) is the number of those classes that are semantically related to c.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>LSLD</rdf1:acronym>
         <rdfs:comment>The degree in which LR classes are semantically linked to the classes exhibiting the corresponding lexical regularity.</rdfs:comment>
@@ -1769,7 +1788,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NamesPerAnnotationPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with annotation properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are annotation properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are annotation properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with annotation properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are annotation properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are annotation properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.
+NxAP = N_AP / AP, where N_AP is the total number of names associated with the annotation properties and AP is the number of annotation properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NxAP</rdf1:acronym>
         <rdfs:comment>The total number of annotation property names over the total number of annotation properties.</rdfs:comment>
@@ -1850,7 +1870,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NamesPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with classes, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are classes without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are classes with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with classes, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are classes without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are classes with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.
+NxC = N_C / C, where N_C is the total number of names associated with the classes and C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NxC</rdf1:acronym>
         <rdfs:comment>The total number of class names over the total number of classes.</rdfs:comment>
@@ -1931,7 +1952,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NamesPerDataPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with data type properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are data type properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are data type properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with data type properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are data type properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are data type properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.
+NxDP = N_DP / DP, where N_DP is the total number of names associated with the data properties and DP is the number of data properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NxDP</rdf1:acronym>
         <rdfs:comment>The total number of data property names over the total number of data properties.</rdfs:comment>
@@ -2012,7 +2034,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NamesPerObjectPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with object properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are object properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are object properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with object properties, and uses the list of annotation properties used by the community for names (rdfs:label, skos:prefLabel, foaf:name, etc.). Then, this metric is calculated as the number of names associated with ontology object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers. Values lower than one mean that there are object properties without any name in the ontology. Contrariwise, a value greater than 1 indicates that there are object properties with multiple names; possibly caused by the inclusion of multilingual names or by some design decision.
+NxOP = N_OP / OP, where N_OP is the total number of names associated with the object properties and OP is the number of object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NxOP</rdf1:acronym>
         <rdfs:comment>The total number of object property names over the total number of object properties.</rdfs:comment>
@@ -2047,7 +2070,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NamesPerPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with properties, which can also be provided by using different annotation properties used by the community to include names (rdfs:label, skos:prefLabel, foaf:name, etc.). This metric is calculated as the total number of names associated with ontology properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of names associated with properties, which can also be provided by using different annotation properties used by the community to include names (rdfs:label, skos:prefLabel, foaf:name, etc.). This metric is calculated as the total number of names associated with ontology properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+NxP = (N_AP + N_DP + N_OP) / (AP + DP + OP), where N_AP, N_DP and N_OP are the total numbers of names associated with the annotation, data and object properties, and AP, DP and OP are the numbers of annotation, data and object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NxP</rdf1:acronym>
         <rdfs:comment>Number of names per property in the ontology, considering object, datatype, and annotation properties.</rdfs:comment>
@@ -2082,7 +2106,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NumberOfClassesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>This metric calculates the number of classes asserted in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>This metric calculates the number of classes asserted in the ontology.
+NCLASSES = C, where C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NCLASSES</rdf1:acronym>
         <rdfs:label>number of classes metric</rdfs:label>
@@ -2134,7 +2159,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NumberOfLexicalRegularitiesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric examines the names of the ontology classes, stabished by using &apos;rdfs:label&apos;, and identifies the number of lexical regularities appearing in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric examines the names of the ontology classes, stabished by using &apos;rdfs:label&apos;, and identifies the number of lexical regularities appearing in the ontology.
+NLR = LR, where LR is the number of lexical regularities appearing in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NLR</rdf1:acronym>
         <rdfs:comment>The number of lexical regularities found in the ontology.</rdfs:comment>
@@ -2187,7 +2213,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#NumberOfLexicalRegularityClassesMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric returns the number of ontology classes whose complete name, set by using &apos;rdfs:label&apos;, is a lexical regularity.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric returns the number of ontology classes whose complete name, set by using &apos;rdfs:label&apos;, is a lexical regularity.
+NLRC = |C_LR|, where C_LR is the set of LR classes, i.e. the classes whose complete name is a lexical regularity, and |C_LR| is its size.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>NLRC</rdf1:acronym>
         <rdfs:comment>The number of ontology classes whose name is a lexical regularity.</rdfs:comment>
@@ -2275,10 +2302,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ObjectPropertiesWithNoDescriptionMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of object properties lacking a description in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of object properties lacking a description in the ontology.
+OPWND = OP_¬D / OP, where OP is the number of object properties in the ontology and OP_¬D is the number of object properties with no description.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>OPWND</rdf1:acronym>
-        <rdfs:comment>The Percentage of object properties lacking a description in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of object properties lacking a description in the ontology.</rdfs:comment>
         <rdfs:label>object properties with no description metric</rdfs:label>
     </owl:Class>
     
@@ -2356,10 +2384,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ObjectPropertiesWithNoNameMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of object properties lacking a name in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of object properties lacking a name in the ontology.
+OPWNN = OP_¬N / OP, where OP is the number of object properties in the ontology and OP_¬N is the number of object properties with no name.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>OPWNN</rdf1:acronym>
-        <rdfs:comment>The Percentage of object properties lacking a name in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of object properties lacking a name in the ontology.</rdfs:comment>
         <rdfs:label>object properties with no name metric</rdfs:label>
     </owl:Class>
     
@@ -2437,10 +2466,11 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#ObjectPropertiesWithNoSynonymMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115>The Percentage of object properties lacking a synonym in the ontology.</obo:IAO_0000115>
+        <obo:IAO_0000115>Proportion of object properties lacking a synonym in the ontology.
+OPWNS = OP_¬S / OP, where OP is the number of object properties in the ontology and OP_¬S is the number of object properties with no synonym.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>OPWNS</rdf1:acronym>
-        <rdfs:comment>The Percentage of object properties lacking a synonym in the ontology.</rdfs:comment>
+        <rdfs:comment>Proportion of object properties lacking a synonym in the ontology.</rdfs:comment>
         <rdfs:label>object properties with no synonym metric</rdfs:label>
     </owl:Class>
     
@@ -2584,7 +2614,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SynonymsPerAnnotationPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with annotation properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with annotation properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with annotation properties divided by the total number of annotation properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+SxAP = S_AP / AP, where S_AP is the total number of synonyms associated with the annotation properties and AP is the number of annotation properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SxAP</rdf1:acronym>
         <rdfs:comment>The total number of annotation property synonyms over the total number of annotation properties.</rdfs:comment>
@@ -2665,7 +2696,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SynonymsPerClassMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with classes, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with classes, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with classes divided by the total number of classes in the ontology. The range of the value of this metric is the set of real positive numbers.
+SxC = S_C / C, where S_C is the total number of synonyms associated with the classes and C is the number of classes in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SxC</rdf1:acronym>
         <rdfs:comment>The total number of class synonyms over the total number of classes.</rdfs:comment>
@@ -2746,7 +2778,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SynonymsPerDataPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with data type properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with data type properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with data type properties divided by the total number of data type properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+SxDP = S_DP / DP, where S_DP is the total number of synonyms associated with the data properties and DP is the number of data properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SxDP</rdf1:acronym>
         <rdfs:comment>The total number of data property synonyms over the total number of data properties.</rdfs:comment>
@@ -2827,7 +2860,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SynonymsPerObjectPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with object properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with object properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with object properties divided by the total number of object properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+SxOP = S_OP / OP, where S_OP is the total number of synonyms associated with the object properties and OP is the number of object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SxOP</rdf1:acronym>
         <rdfs:comment>The total number of object property synonyms over the total number of object properties.</rdfs:comment>
@@ -2862,7 +2896,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SynonymsPerPropertyMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric accounts for the number of synonyms associated with properties, which can also be provided by using different annotation properties used by the community to include synonyms (oboInOwl:hasExactSynonym, skos:altLabel, iao:0000118, etc.). This metric is calculated as the number of synonyms associated with properties (including annotation, data, and object properties) divided by the total number of properties in the ontology. The range of the value of this metric is the set of real positive numbers.
+SxP = (S_AP + S_DP + S_OP) / (AP + DP + OP), where S_AP, S_DP and S_OP are the total numbers of synonyms associated with the annotation, data and object properties, and AP, DP and OP are the numbers of annotation, data and object properties in the ontology.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SxP</rdf1:acronym>
         <rdfs:comment>The total number of property synonyms over the total number of properties, including data, object and annotation properties.</rdfs:comment>
@@ -2933,7 +2968,8 @@
                 <owl:hasValue rdf:resource="https://purl.org/oquo-huron#SystematicNamingMetricScale"/>
             </owl:Restriction>
         </rdfs:subClassOf>
-        <obo:IAO_0000115 xml:lang="en">This metric is related to the ontology design principle that states that classes in the same taxonomy should share part of their name, since subclasses are specializations of the parent class. In other words, class names should follow a genus-differentia style. This metric is calculated as the ratio of subclasses of an LR class that exhibit the lexical regularity of the parent class. This requires to calculate how many subclasses of a given LR class exhibit the lexical regularity in their name (positive cases) and how many do not (negative cases). The value of the metric is calculated by dividing the positive cases by the total number of cases. It is calculated for each LR class. The final value of the metric for an ontology is calculated as the sum of all the positive cases divided by the sum of all the positive and negative cases obtained by each LR class in the ontology. The value is in the range [0, 1], the highest values representing the best values for the metric.</obo:IAO_0000115>
+        <obo:IAO_0000115 xml:lang="en">This metric is related to the ontology design principle that states that classes in the same taxonomy should share part of their name, since subclasses are specializations of the parent class. In other words, class names should follow a genus-differentia style. This metric is calculated as the ratio of subclasses of an LR class that exhibit the lexical regularity of the parent class. This requires to calculate how many subclasses of a given LR class exhibit the lexical regularity in their name (positive cases) and how many do not (negative cases). The value of the metric is calculated by dividing the positive cases by the total number of cases. It is calculated for each LR class. The final value of the metric for an ontology is calculated as the sum of all the positive cases divided by the sum of all the positive and negative cases obtained by each LR class in the ontology. The value is in the range [0, 1], the highest values representing the best values for the metric.
+SYSNAM = (Σ_{c ∈ C_LR} subclassExhibiting(c)) / (Σ_{c ∈ C_LR} subclass(c)), where C_LR is the set of LR classes, i.e. the classes whose complete name is a lexical regularity, subclass(c) is the number of direct and indirect subclasses of c, and subclassExhibiting(c) is the number of those subclasses whose name exhibits the name of c.</obo:IAO_0000115>
         <dc:source rdf:resource="https://doi.org/10.1109/ACCESS.2023.3316512"/>
         <rdf1:acronym>SYSNAM</rdf1:acronym>
         <rdfs:comment>The degree in which hierarchies under LR classes exhibit the lexical regularity of the parent class.</rdfs:comment>
@@ -3193,7 +3229,7 @@
         <rdf:type rdf:resource="http://www.wurvoc.org/vocabularies/om-1.8/Ratio_scale"/>
         <rdf:type rdf:resource="https://purl.org/oquo#RawScale"/>
         <QualityModel:hasRankigFunction rdf:resource="http://purl.org/net/QualityModel#HigherBest"/>
-        <obo:IAO_0000115>The percentage of classes in the ontology that are LR classes.</obo:IAO_0000115>
+        <obo:IAO_0000115>The proportion of classes in the ontology that are LR classes.</obo:IAO_0000115>
         <rdfs:label>lexical resularity class percentage metric scale</rdfs:label>
     </owl:NamedIndividual>
     
